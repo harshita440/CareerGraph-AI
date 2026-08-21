@@ -1,0 +1,241 @@
+BACHELOR OF ENGINEERING — COMPUTER SCIENCE AND ENGINEERING
+SAMPLE UNIVERSITY CURRICULUM
+
+SEMESTER 1
+
+Programming in C
+- Introduction to programming
+- Variables and data types
+- Control structures
+- Functions
+- Arrays
+- Pointers
+- Structures
+- File handling
+
+Engineering Mathematics I
+- Differential calculus
+- Integral calculus
+- Matrices
+- Linear algebra
+
+Digital Logic Design
+- Boolean algebra
+- Logic gates
+- Combinational circuits
+- Sequential circuits
+- Digital systems
+
+SEMESTER 2
+
+Object Oriented Programming
+- Classes and objects
+- Inheritance
+- Polymorphism
+- Encapsulation
+- Exception handling
+
+Data Structures
+- Arrays
+- Linked lists
+- Stacks
+- Queues
+- Trees
+- Graphs
+- Hash tables
+
+Discrete Mathematics
+- Set theory
+- Relations
+- Functions
+- Graph theory
+- Logic
+
+SEMESTER 3
+
+Design and Analysis of Algorithms
+- Algorithm complexity
+- Big O notation
+- Searching
+- Sorting
+- Divide and conquer
+- Greedy algorithms
+- Dynamic programming
+- Graph algorithms
+
+Database Management Systems
+- Relational databases
+- ER diagrams
+- Relational algebra
+- SQL
+- Normalization
+- Transactions
+- Indexing
+- Database security
+
+Operating Systems
+- Processes
+- Threads
+- CPU scheduling
+- Memory management
+- Virtual memory
+- File systems
+- Deadlocks
+- Synchronization
+
+SEMESTER 4
+
+Computer Networks
+- OSI model
+- TCP/IP
+- Network protocols
+- IP addressing
+- Routing
+- HTTP
+- DNS
+- Network security
+
+Software Engineering
+- Software development lifecycle
+- Agile methodology
+- Requirements engineering
+- Software testing
+- Version control concepts
+
+Theory of Computation
+- Finite automata
+- Regular expressions
+- Context-free grammars
+- Pushdown automata
+- Turing machines
+
+SEMESTER 5
+
+Python Programming
+- Python syntax
+- Functions
+- Object oriented programming
+- Modules
+- File handling
+- Exception handling
+- Python libraries
+
+Web Technologies
+- HTML
+- CSS
+- JavaScript
+- HTTP
+- REST APIs
+- Client-server architecture
+
+Artificial Intelligence
+- Introduction to AI
+- Search algorithms
+- Knowledge representation
+- Machine learning introduction
+
+SEMESTER 6
+
+Machine Learning
+- Supervised learning
+- Unsupervised learning
+- Regression
+- Classification
+- Clustering
+- Model evaluation
+
+Cloud Computing
+- Cloud computing concepts
+- Virtualization
+- Infrastructure as a Service
+- Platform as a Service
+- Software as a Service
+
+Mobile Application Development
+- Mobile application architecture
+- UI development
+- APIs
+- Application deployment
+
+SEMESTER 7
+
+Cyber Security
+- Cryptography
+- Authentication
+- Network security
+- Application security
+- Security threats
+
+Big Data Analytics
+- Big data concepts
+- Data processing
+- Data analytics
+- Distributed computing
+
+Project Management
+- Project planning
+- Risk management
+- Team management
+- Software project estimation
+
+SEMESTER 8
+
+Major Project
+- Software development
+- Requirements analysis
+- System design
+- Implementation
+- Testing
+- Deployment
+- Documentation
+
+Professional Skills
+- Communication
+- Presentation
+- Teamwork
+- Problem solving
+
+CURRENT CURRICULUM TECHNOLOGY COVERAGE
+
+Strong coverage:
+C
+C++
+Python
+Data Structures
+Algorithms
+SQL
+Database Management
+Operating Systems
+Computer Networks
+HTML
+CSS
+JavaScript
+Machine Learning
+
+Moderate coverage:
+Cloud Computing
+REST APIs
+Software Testing
+Cyber Security
+Big Data
+
+Limited or no explicit coverage:
+Git
+GitHub
+Docker
+Kubernetes
+CI/CD
+AWS
+Azure
+GCP
+React
+Node.js
+FastAPI
+Microservices
+System Design
+DevOps
+Data Engineering
+MLOps
+Generative AI
+Large Language Models
+Prompt Engineering

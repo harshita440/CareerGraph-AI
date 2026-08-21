@@ -1,0 +1,249 @@
+JOB DESCRIPTION 1 — SOFTWARE ENGINEER
+
+We are looking for a Software Engineer to build scalable backend services.
+
+Requirements:
+- Strong Python programming
+- Data Structures and Algorithms
+- SQL and relational databases
+- Git and GitHub
+- REST APIs
+- Docker
+- Linux
+- Unit testing
+- Knowledge of AWS is preferred
+- Strong problem solving skills
+
+
+JOB DESCRIPTION 2 — FULL STACK DEVELOPER
+
+Requirements:
+- JavaScript
+- React
+- HTML and CSS
+- Node.js
+- REST APIs
+- SQL
+- Git
+- GitHub
+- Docker
+- CI/CD
+- Agile development
+- Strong communication skills
+
+
+JOB DESCRIPTION 3 — MACHINE LEARNING ENGINEER
+
+Requirements:
+- Python
+- Machine Learning
+- Deep Learning
+- TensorFlow or PyTorch
+- NumPy
+- Pandas
+- SQL
+- Git
+- Docker
+- AWS
+- Model deployment
+- MLOps
+
+
+JOB DESCRIPTION 4 — BACKEND ENGINEER
+
+Requirements:
+- Python
+- FastAPI or Django
+- REST APIs
+- Microservices
+- PostgreSQL
+- Redis
+- Docker
+- Kubernetes
+- Git
+- CI/CD
+- AWS
+- Linux
+- System Design
+
+
+JOB DESCRIPTION 5 — DATA ENGINEER
+
+Requirements:
+- Python
+- SQL
+- Data Structures
+- ETL pipelines
+- Data Warehousing
+- Apache Spark
+- Airflow
+- Docker
+- AWS
+- Git
+- Linux
+- Distributed systems
+
+
+JOB DESCRIPTION 6 — CLOUD ENGINEER
+
+Requirements:
+- AWS
+- Azure
+- Cloud Computing
+- Linux
+- Docker
+- Kubernetes
+- Terraform
+- CI/CD
+- Git
+- Networking
+- Infrastructure as Code
+- Monitoring
+
+
+JOB DESCRIPTION 7 — SOFTWARE DEVELOPMENT ENGINEER
+
+Requirements:
+- Strong programming fundamentals
+- Data Structures and Algorithms
+- Python, Java or C++
+- Object Oriented Programming
+- SQL
+- Git
+- Linux
+- System Design
+- Distributed Systems
+- AWS
+- Docker
+- Unit Testing
+
+
+JOB DESCRIPTION 8 — FRONTEND ENGINEER
+
+Requirements:
+- JavaScript
+- TypeScript
+- React
+- HTML
+- CSS
+- REST APIs
+- Git
+- GitHub
+- Testing
+- CI/CD
+- Responsive web development
+
+
+JOB DESCRIPTION 9 — DEVOPS ENGINEER
+
+Requirements:
+- Linux
+- Git
+- Docker
+- Kubernetes
+- CI/CD
+- Jenkins
+- GitHub Actions
+- AWS
+- Terraform
+- Monitoring
+- Cloud Computing
+- Networking
+- Scripting
+
+
+JOB DESCRIPTION 10 — AI ENGINEER
+
+Requirements:
+- Python
+- Machine Learning
+- Deep Learning
+- Generative AI
+- Large Language Models
+- Prompt Engineering
+- RAG
+- Vector Databases
+- PyTorch
+- Git
+- Docker
+- Cloud deployment
+
+
+JOB DESCRIPTION 11 — SOFTWARE ENGINEER
+
+Requirements:
+- Python
+- Java
+- Data Structures and Algorithms
+- SQL
+- Operating Systems
+- Computer Networks
+- Git
+- Docker
+- REST APIs
+- Cloud Computing
+- System Design
+
+
+JOB DESCRIPTION 12 — FULL STACK ENGINEER
+
+Requirements:
+- React
+- JavaScript
+- Node.js
+- Python
+- REST APIs
+- SQL
+- MongoDB
+- Git
+- Docker
+- AWS
+- CI/CD
+- Testing
+
+
+JOB DESCRIPTION 13 — DATA SCIENTIST
+
+Requirements:
+- Python
+- Statistics
+- Machine Learning
+- Pandas
+- NumPy
+- SQL
+- Data Visualization
+- Jupyter
+- Git
+- Cloud Computing
+
+
+JOB DESCRIPTION 14 — CLOUD SOFTWARE ENGINEER
+
+Requirements:
+- Python
+- Cloud Computing
+- AWS
+- Docker
+- Kubernetes
+- Microservices
+- REST APIs
+- Git
+- CI/CD
+- Linux
+- System Design
+
+
+JOB DESCRIPTION 15 — ML PLATFORM ENGINEER
+
+Requirements:
+- Python
+- Machine Learning
+- MLOps
+- Docker
+- Kubernetes
+- AWS
+- CI/CD
+- Git
+- Model Deployment
+- Monitoring
+- Data Pipelines

@@ -1,0 +1,99 @@
+INDUSTRY SKILLS AND TECHNOLOGY DEMAND REPORT
+2026 SAMPLE DATASET
+
+The technology industry continues to move toward cloud-native,
+AI-enabled and highly automated software development environments.
+
+The following skills are increasingly important for entry-level
+and early-career software engineering roles.
+
+PYTHON
+
+Python remains one of the most widely used programming languages
+for backend development, data science, automation and artificial
+intelligence.
+
+CLOUD COMPUTING
+
+Cloud platforms such as AWS, Microsoft Azure and Google Cloud
+are increasingly used to deploy and operate software applications.
+
+DEVOPS
+
+Modern engineering teams increasingly expect developers to
+understand CI/CD, infrastructure automation and deployment
+workflows.
+
+DOCKER AND CONTAINERS
+
+Containerization is widely used to package and deploy applications.
+Docker is considered an important skill for modern backend and
+DevOps roles.
+
+KUBERNETES
+
+Kubernetes is increasingly used for orchestrating containerized
+applications in large-scale cloud environments.
+
+GIT AND GITHUB
+
+Version control is considered a fundamental professional skill
+for software developers. Git and GitHub are widely used in
+collaborative software development.
+
+SYSTEM DESIGN
+
+Software engineers increasingly need to understand how scalable
+systems are designed, including APIs, databases, caching,
+microservices and distributed systems.
+
+GENERATIVE AI
+
+Generative AI and Large Language Models are creating new software
+engineering roles and changing existing development workflows.
+
+Important related skills include:
+- Large Language Models
+- Prompt Engineering
+- Retrieval Augmented Generation
+- Vector Databases
+- AI APIs
+- Model Deployment
+
+DATA ENGINEERING
+
+Organizations increasingly require engineers who can build data
+pipelines, process large datasets and operate data platforms.
+
+Important technologies include:
+- SQL
+- ETL
+- Apache Spark
+- Airflow
+- Data Warehousing
+
+SOFTWARE ENGINEERING FUNDAMENTALS
+
+Data Structures, Algorithms, Object Oriented Programming, SQL,
+Operating Systems and Computer Networks remain important
+foundational skills.
+
+SUMMARY
+
+The strongest industry trend is toward engineers who combine
+strong computer science fundamentals with practical engineering
+skills.
+
+The largest curriculum-to-industry gaps commonly occur in areas
+such as:
+
+- Cloud deployment
+- DevOps
+- Docker
+- Kubernetes
+- CI/CD
+- System Design
+- Git/GitHub
+- Generative AI
+- MLOps
+- Data Engineering
